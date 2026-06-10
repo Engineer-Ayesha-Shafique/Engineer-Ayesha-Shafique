@@ -9,7 +9,7 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Engineer-Ayesha-Shafique&label=visitors&color=00c2a8&style=flat-square" />
   <img src="https://img.shields.io/github/followers/Engineer-Ayesha-Shafique?label=followers&style=flat-square&color=00c2a8" />
-  <img src="https://img.shields.io/badge/public_repos-26-00c2a8?style=flat-square" />
+  <img src="https://img.shields.io/badge/dynamic/json?label=public_repos&query=%24.public_repos&url=https%3A%2F%2Fapi.github.com%2Fusers%2FEngineer-Ayesha-Shafique&color=00c2a8&style=flat-square" />
 </p>
 
 ---
@@ -72,11 +72,29 @@ $ cat about.txt
 
 ### stats
 
+<!--
+  STATS NOTE — to include private repo contributions, the public
+  `github-readme-stats.vercel.app` and `streak-stats.demolab.com` hosts
+  cannot do it (their server tokens cannot read your private data, so
+  count_private is silently ignored). To make private repos count:
+    1. Fork https://github.com/anuraghazra/github-readme-stats
+    2. Deploy the fork on Vercel (free)
+    3. Generate a classic Personal Access Token with `repo` scope
+    4. In Vercel project settings, add env var: PAT_1 = <token>
+    5. Replace `github-readme-stats.vercel.app` below with your fork URL
+    6. Repeat the fork+deploy dance for DenverCoder1/github-readme-streak-stats
+       and replace `streak-stats.demolab.com` with that URL.
+  Search for SELF_HOST_SWAP markers below to find the swap points.
+-->
+
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Engineer-Ayesha-Shafique&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Engineer-Ayesha-Shafique&layout=compact&theme=tokyonight&hide_border=true&langs_count=10" />
+  <!-- SELF_HOST_SWAP: replace github-readme-stats.vercel.app with your fork URL -->
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Engineer-Ayesha-Shafique&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&cache_seconds=14400" />
+  <!-- SELF_HOST_SWAP: replace github-readme-stats.vercel.app with your fork URL -->
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Engineer-Ayesha-Shafique&layout=compact&theme=tokyonight&hide_border=true&langs_count=10&cache_seconds=14400" />
 </p>
 <p align="center">
+  <!-- SELF_HOST_SWAP: replace streak-stats.demolab.com with your fork URL -->
   <img src="https://streak-stats.demolab.com?user=Engineer-Ayesha-Shafique&theme=tokyonight&hide_border=true" />
 </p>
 
