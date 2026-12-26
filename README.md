@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=900&color=00C2A8&center=true&vCenter=true&width=760&lines=5%2B+years+building+AI+%2B+backend+systems.;I+train+models%2C+ship+APIs%2C+and+sometimes+design+CPUs.;Terminal+Bench+%2B+OS-level+agent+evaluation+in+real+work.;Public+repos+here+show+the+personal+side+of+my+builds." />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=900&color=00C2A8&center=true&vCenter=true&width=760&lines=6%2B+years+building+AI+%2B+backend+systems.;I+train+models%2C+ship+APIs%2C+and+sometimes+design+CPUs.;Terminal+Bench+%2B+OS-level+agent+evaluation+in+real+work.;Public+repos+here+show+the+personal+side+of+my+builds." />
 </p>
 
 <p align="center">
