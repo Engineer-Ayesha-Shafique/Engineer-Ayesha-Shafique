@@ -26,11 +26,10 @@ drwx backend/   # Django, FastAPI, .NET/C#, Node
 drwx rtl/       # RISC-V cores, FSMs, SystemVerilog
 drwx fun/       # pygame, racing games, text-to-music
 $ cat about.txt
-- learning : Python, Django, neural networks
 - exp      : 6+ years in AI + backend engineering
 - now      : long-horizon coding + ML tasks for AI models, team lead
 - works in : Python, C#/.NET, and some Rust, Go, TypeScript, Java, C++
-- ask me   : image processing, C#, scalable web, python workflows
+- ask me   : neural networks, image processing, C#, Django, scalable web, python workflows
 - reach me : shafiqr504@gmail.com
 ```
 
@@ -51,8 +50,6 @@ A result like that only means something if the task is fair, so I keep asking th
 1. Can it really be solved? I write a full solution first.
 2. Does the grader check the work, or only what the agent says about it?
 3. Is there a shortcut? If I can find one, an agent will too.
-
-I ask the same about other people's tasks: I lead a team of seven, with close to 200 review rounds so far.
 
 ---
 
