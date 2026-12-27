@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=900&color=00C2A8&center=true&vCenter=true&width=760&lines=6%2B+years+building+AI+%2B+backend+systems.;I+train+models%2C+ship+APIs%2C+and+sometimes+design+CPUs.;Terminal+Bench+%2B+OS-level+agent+evaluation+in+real+work.;Public+repos+here+show+the+personal+side+of+my+builds." />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=900&color=00C2A8&center=true&vCenter=true&width=760&lines=6%2B+years+building+AI+%2B+backend+systems.;I+build+long+tasks+that+AI+models+learn+from.;Some+keep+an+AI+agent+busy+for+50%2B+hours.;I+train+models%2C+ship+APIs%2C+and+sometimes+design+CPUs.;Terminal+Bench+%2B+OS-level+agent+evaluation+in+real+work.;Public+repos+here+show+the+personal+side+of+my+builds." />
 </p>
 
 <p align="center">
@@ -20,27 +20,65 @@
 $ whoami
 ayesha - computer engineer @ UET Lahore
 $ ls -la ~/projects
+drwx agents/    # long-horizon tasks, graders, RAG apps
 drwx ml/        # UNet, ResNet, captioning, IDS
 drwx backend/   # Django, FastAPI, .NET/C#, Node
 drwx rtl/       # RISC-V cores, FSMs, SystemVerilog
 drwx fun/       # pygame, racing games, text-to-music
 $ cat about.txt
 - learning : Python, Django, neural networks
-- exp      : 5+ years in AI + backend engineering
+- exp      : 6+ years in AI + backend engineering
+- now      : long-horizon coding + ML tasks for AI models, team lead
+- works in : Python, C#/.NET, and some Rust, Go, TypeScript, Java, C++
 - ask me   : image processing, C#, scalable web, python workflows
 - reach me : shafiqr504@gmail.com
 ```
 
 ---
 
+### one run
+
+I build long coding and machine learning tasks that AI models are trained and tested on. This is one attempt at one of them:
+
+```text
+time      56 h
+steps     2,000
+result    not solved
+```
+
+A result like that only means something if the task is fair, so I keep asking three questions:
+
+1. Can it really be solved? I write a full solution first.
+2. Does the grader check the work, or only what the agent says about it?
+3. Is there a shortcut? If I can find one, an agent will too.
+
+I ask the same about other people's tasks: I lead a team of seven, with close to 200 review rounds so far.
+
+---
+
 ### what I do (private repos, indirect version)
 
+- Design **ultra-long-horizon coding tasks**: big engineering problems in areas like firmware, robotics and scientific computing, where one attempt can take an agent days.
+- Build **machine learning environments** on real data, with a reference solution, a grader and checks against cheating.
+- Work on **code quality tasks** that ask whether an AI's change is good enough to merge, and not only whether the tests pass.
 - Build and review **terminal-based and OS-level agent eval tasks** (Terminal Bench + OS-style flows), including validation logic for flaky real-world UI behavior.
 - Build **agentic systems** too (including **OpenClaw-style workflows**) with multi-step planning, tool orchestration, and eval loops.
 - Write **reasoning benchmarks and SFT datasets** for code/math tasks with deterministic oracles, rubric-driven QA, and reproducible pipelines.
-- Lead parts of **reviewer training + QA workflows**: alignment, escalation handling, and evaluation consistency checks.
+- Lead a **team of seven** and its **reviews**, plus reviewer training and QA workflows: alignment, escalation handling, and evaluation consistency checks.
+- Turn ideas into **AI products** with RAG and agents, including document search on real files.
 - Build **scalable web backends** in **C#/.NET and Python**: alerts, notifications, search tuning, data sync, and API modules that stay production-safe.
 - Design reliable **Python workflows** for automation + CI (eval harnesses, validators, data pipelines, and reporting).
+
+---
+
+### recent pull requests
+
+| Project | What went wrong | Status |
+|---|---|---|
+| [folium](https://github.com/python-visualization/folium/pull/2505) | A script inside a popup left the whole map blank | ![status](https://img.shields.io/github/pulls/detail/state/python-visualization/folium/2505?label=&style=flat-square) |
+| [docformatter](https://github.com/PyCQA/docformatter/pull/492) | `:param:` lines were merged into the summary, so the parameter docs were lost | ![status](https://img.shields.io/github/pulls/detail/state/PyCQA/docformatter/492?label=&style=flat-square) |
+| [pyexcel](https://github.com/pyexcel/pyexcel/pull/343) | Reading an empty file crashed | ![status](https://img.shields.io/github/pulls/detail/state/pyexcel/pyexcel/343?label=&style=flat-square) |
+| [local-deep-research](https://github.com/LearningCircuit/local-deep-research/pull/11825) | One search engine crashed when it was used from the Python API | ![status](https://img.shields.io/github/pulls/detail/state/LearningCircuit/local-deep-research/11825?label=&style=flat-square) |
 
 ---
 
@@ -49,6 +87,7 @@ $ cat about.txt
 | Repo | Why it is featured |
 |---|---|
 | [`Brain-Tumor-Segmentation-and-Detection-using-UNET-and-Watershed-in-Python`](https://github.com/Engineer-Ayesha-Shafique/Brain-Tumor-Segmentation-and-Detection-using-UNET-and-Watershed-in-Python) | MRI tumor segmentation with UNet + Watershed, one of my most starred projects. |
+| [`Decoding-Lung-Tumorigenesis-through-Genetic-Biomarkers`](https://github.com/Engineer-Ayesha-Shafique/Decoding-Lung-Tumorigenesis-through-Genetic-Biomarkers) | Looks for genetic markers of early lung cancer and trains models to predict it. |
 | [`RISC-V-Pipelined-Processor-with-CSR`](https://github.com/Engineer-Ayesha-Shafique/RISC-V-Pipelined-Processor-with-CSR) | SystemVerilog pipelined CPU with CSR support - core computer engineering build. |
 | [`Generalized-Elevator-Control-System-Using-System-Verilog`](https://github.com/Engineer-Ayesha-Shafique/Generalized-Elevator-Control-System-Using-System-Verilog) | FSM-based multi-floor elevator controller in RTL. |
 | [`StreamSocket-A-Real-Time-Video-Streaming-Solution`](https://github.com/Engineer-Ayesha-Shafique/StreamSocket-A-Real-Time-Video-Streaming-Solution) | Real-time audio/video streaming over UDP. |
@@ -70,31 +109,24 @@ $ cat about.txt
 
 ---
 
+### tools
+
+<p align="center">
+  <img alt="Python, C#, .NET, Rust, Go, TypeScript, React, Java, C++, PyTorch, FastAPI, Django, Docker, Linux" src="https://skillicons.dev/icons?i=py,cs,dotnet,rust,go,ts,react,java,cpp,pytorch,fastapi,django,docker,linux" />
+</p>
+
+---
+
 ### stats
 
-<!--
-  STATS NOTE — to include private repo contributions, the public
-  `github-readme-stats.vercel.app` and `streak-stats.demolab.com` hosts
-  cannot do it (their server tokens cannot read your private data, so
-  count_private is silently ignored). To make private repos count:
-    1. Fork https://github.com/anuraghazra/github-readme-stats
-    2. Deploy the fork on Vercel (free)
-    3. Generate a classic Personal Access Token with `repo` scope
-    4. In Vercel project settings, add env var: PAT_1 = <token>
-    5. Replace `github-readme-stats.vercel.app` below with your fork URL
-    6. Repeat the fork+deploy dance for DenverCoder1/github-readme-streak-stats
-       and replace `streak-stats.demolab.com` with that URL.
-  Search for SELF_HOST_SWAP markers below to find the swap points.
--->
-
 <p align="center">
-  <!-- SELF_HOST_SWAP: replace github-readme-stats.vercel.app with your fork URL -->
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Engineer-Ayesha-Shafique&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&cache_seconds=14400" />
-  <!-- SELF_HOST_SWAP: replace github-readme-stats.vercel.app with your fork URL -->
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Engineer-Ayesha-Shafique&layout=compact&theme=tokyonight&hide_border=true&langs_count=10&cache_seconds=14400" />
+  <img alt="Contributions over the last year" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Engineer-Ayesha-Shafique&theme=tokyonight" />
 </p>
 <p align="center">
-  <!-- SELF_HOST_SWAP: replace streak-stats.demolab.com with your fork URL -->
+  <img alt="Stars, commits and pull requests" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Engineer-Ayesha-Shafique&theme=tokyonight" />
+  <img alt="Top languages by repository" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Engineer-Ayesha-Shafique&theme=tokyonight" />
+</p>
+<p align="center">
   <img src="https://streak-stats.demolab.com?user=Engineer-Ayesha-Shafique&theme=tokyonight&hide_border=true" />
 </p>
 
