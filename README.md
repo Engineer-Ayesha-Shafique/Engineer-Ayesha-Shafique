@@ -73,7 +73,7 @@ A result like that only means something if the task is fair, so I keep asking th
 | Project | What went wrong | Status |
 |---|---|---|
 | [folium](https://github.com/python-visualization/folium/pull/2505) | A script inside a popup left the whole map blank | ![merged](assets/merged.svg) |
-| [smartcore](https://github.com/smartcorelib/smartcore/pull/652) | Encoding two category columns overwrote part of the data after them | ![merged](assets/merged.svg) |
+| [smartcore](https://github.com/smartcorelib/smartcore/pull/652) | A column after two category columns overwrote part of their encoding | ![merged](assets/merged.svg) |
 | [pydash](https://github.com/dgilland/pydash/pull/610) | Filtering by an empty list also returned records with no list at all | ![merged](assets/merged.svg) |
 | [pyexcel](https://github.com/pyexcel/pyexcel/pull/343) | Reading an empty file crashed | ![merged](assets/merged.svg) |
 | [docformatter](https://github.com/PyCQA/docformatter/pull/492) | `:param:` lines were merged into the summary, so the parameter docs were lost | ![open](assets/open.svg) |
