@@ -84,12 +84,9 @@ A result like that only means something if the task is fair, so I keep asking th
 | Repo | Why it is featured |
 |---|---|
 | [`Brain-Tumor-Segmentation-and-Detection-using-UNET-and-Watershed-in-Python`](https://github.com/Engineer-Ayesha-Shafique/Brain-Tumor-Segmentation-and-Detection-using-UNET-and-Watershed-in-Python) | MRI tumor segmentation with UNet + Watershed, one of my most starred projects. |
-| [`Decoding-Lung-Tumorigenesis-through-Genetic-Biomarkers`](https://github.com/Engineer-Ayesha-Shafique/Decoding-Lung-Tumorigenesis-through-Genetic-Biomarkers) | Looks for genetic markers of early lung cancer and trains models to predict it. |
 | [`RISC-V-Pipelined-Processor-with-CSR`](https://github.com/Engineer-Ayesha-Shafique/RISC-V-Pipelined-Processor-with-CSR) | SystemVerilog pipelined CPU with CSR support - core computer engineering build. |
 | [`Generalized-Elevator-Control-System-Using-System-Verilog`](https://github.com/Engineer-Ayesha-Shafique/Generalized-Elevator-Control-System-Using-System-Verilog) | FSM-based multi-floor elevator controller in RTL. |
 | [`StreamSocket-A-Real-Time-Video-Streaming-Solution`](https://github.com/Engineer-Ayesha-Shafique/StreamSocket-A-Real-Time-Video-Streaming-Solution) | Real-time audio/video streaming over UDP. |
-| [`Smart-Hotel-Management-System-Using-Django`](https://github.com/Engineer-Ayesha-Shafique/Smart-Hotel-Management-System-Using-Django) | End-to-end Django web app project. |
-| [`marlin-v2-automation`](https://github.com/Engineer-Ayesha-Shafique/marlin-v2-automation) | Recent automation work around Cursor + WSL tooling. |
 
 <p align="center">
   <a href="https://github.com/Engineer-Ayesha-Shafique?tab=repositories">see all repositories</a>
