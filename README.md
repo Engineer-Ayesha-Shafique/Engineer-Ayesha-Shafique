@@ -8,8 +8,8 @@
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Engineer-Ayesha-Shafique&label=visitors&color=00c2a8&style=flat-square" />
-  <img src="https://img.shields.io/github/followers/Engineer-Ayesha-Shafique?label=followers&style=flat-square&color=00c2a8" />
-  <img src="https://img.shields.io/badge/dynamic/json?label=public_repos&query=%24.public_repos&url=https%3A%2F%2Fapi.github.com%2Fusers%2FEngineer-Ayesha-Shafique&color=00c2a8&style=flat-square" />
+  <img alt="" src="https://img.shields.io/github/followers/Engineer-Ayesha-Shafique?label=followers&style=flat-square&color=00c2a8" />
+  <img alt="" src="https://img.shields.io/badge/dynamic/json?label=public_repos&query=%24.public_repos&url=https%3A%2F%2Fapi.github.com%2Fusers%2FEngineer-Ayesha-Shafique&color=00c2a8&style=flat-square" />
 </p>
 
 ---
@@ -72,10 +72,10 @@ A result like that only means something if the task is fair, so I keep asking th
 
 | Project | What went wrong | Status |
 |---|---|---|
-| [folium](https://github.com/python-visualization/folium/pull/2505) | A script inside a popup left the whole map blank | ![status](https://img.shields.io/github/pulls/detail/state/python-visualization/folium/2505?label=&style=flat-square) |
-| [docformatter](https://github.com/PyCQA/docformatter/pull/492) | `:param:` lines were merged into the summary, so the parameter docs were lost | ![status](https://img.shields.io/github/pulls/detail/state/PyCQA/docformatter/492?label=&style=flat-square) |
-| [pyexcel](https://github.com/pyexcel/pyexcel/pull/343) | Reading an empty file crashed | ![status](https://img.shields.io/github/pulls/detail/state/pyexcel/pyexcel/343?label=&style=flat-square) |
-| [local-deep-research](https://github.com/LearningCircuit/local-deep-research/pull/11825) | One search engine crashed when it was used from the Python API | ![status](https://img.shields.io/github/pulls/detail/state/LearningCircuit/local-deep-research/11825?label=&style=flat-square) |
+| [folium](https://github.com/python-visualization/folium/pull/2505) | A script inside a popup left the whole map blank | ![merged](assets/merged.svg) |
+| [docformatter](https://github.com/PyCQA/docformatter/pull/492) | `:param:` lines were merged into the summary, so the parameter docs were lost | ![open](assets/open.svg) |
+| [pyexcel](https://github.com/pyexcel/pyexcel/pull/343) | Reading an empty file crashed | ![merged](assets/merged.svg) |
+| [local-deep-research](https://github.com/LearningCircuit/local-deep-research/pull/11825) | One search engine crashed when it was used from the Python API | ![open](assets/open.svg) |
 
 ---
 
@@ -121,7 +121,7 @@ A result like that only means something if the task is fair, so I keep asking th
   <img alt="Top languages by repository" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Engineer-Ayesha-Shafique&theme=tokyonight" />
 </p>
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Engineer-Ayesha-Shafique&theme=tokyonight&hide_border=true" />
+  <img alt="Top languages by commit" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Engineer-Ayesha-Shafique&theme=tokyonight" />
 </p>
 
 ---
@@ -129,7 +129,7 @@ A result like that only means something if the task is fair, so I keep asking th
 ### reach me
 
 <p align="center">
-  <a href="mailto:shafiqr504@gmail.com"><img src="https://img.shields.io/badge/email-c14438?style=flat-square&logo=gmail&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/ayesha-shafique-b299061a3"><img src="https://img.shields.io/badge/linkedin-0a66c2?style=flat-square&logo=linkedin&logoColor=white" /></a>
-  <a href="https://github.com/Engineer-Ayesha-Shafique"><img src="https://img.shields.io/badge/github-181717?style=flat-square&logo=github&logoColor=white" /></a>
+  <a href="mailto:shafiqr504@gmail.com"><img alt="email" src="assets/email.svg" /></a>
+  <a href="https://www.linkedin.com/in/ayesha-shafique-b299061a3"><img alt="linkedin" src="assets/linkedin.svg" /></a>
+  <a href="https://github.com/Engineer-Ayesha-Shafique"><img alt="github" src="assets/github.svg" /></a>
 </p>
