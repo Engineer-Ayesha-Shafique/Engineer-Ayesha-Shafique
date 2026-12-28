@@ -70,17 +70,18 @@ A result like that only means something if the task is fair, so I keep asking th
 
 ### recent pull requests
 
-| Project | What went wrong | Status |
-|---|---|---|
-| [folium](https://github.com/python-visualization/folium/pull/2505) | A script inside a popup left the whole map blank | ![merged](assets/merged.svg) |
-| [smartcore](https://github.com/smartcorelib/smartcore/pull/652) | A column after two category columns overwrote part of their encoding | ![merged](assets/merged.svg) |
-| [pydash](https://github.com/dgilland/pydash/pull/610) | Filtering by an empty list also returned records with no list at all | ![merged](assets/merged.svg) |
-| [pyexcel](https://github.com/pyexcel/pyexcel/pull/343) | Reading an empty file crashed | ![merged](assets/merged.svg) |
-| [local-deep-research](https://github.com/LearningCircuit/local-deep-research/pull/11826) | Search filters were ignored when the AI model sent the list as text | ![merged](assets/merged.svg) |
-| [docformatter](https://github.com/PyCQA/docformatter/pull/492) | `:param:` lines were merged into the summary, so the parameter docs were lost | ![open](assets/open.svg) |
-| [local-deep-research](https://github.com/LearningCircuit/local-deep-research/pull/11825) | One search engine crashed when it was used from the Python API | ![open](assets/open.svg) |
-| [cyclopts](https://github.com/BrianPugh/cyclopts/pull/1276) | Giving one option both a value and a sub-value crashed with a raw Python error | ![open](assets/open.svg) |
-| [fastapi-pagination](https://github.com/uriyyo/fastapi-pagination/pull/2193) | Paging a query limited to 12 rows still returned every row in the table | ![open](assets/open.svg) |
+| Project | Stars | What went wrong | Status |
+|---|---|---|---|
+| [local-deep-research](https://github.com/LearningCircuit/local-deep-research/pull/11826) | 9.9k | Search filters were ignored when the AI model sent the list as text | ![merged](assets/merged.svg) |
+| [local-deep-research](https://github.com/LearningCircuit/local-deep-research/pull/11822) | 9.9k | Cancelled hybrid searches had no test | ![merged](assets/merged.svg) |
+| [folium](https://github.com/python-visualization/folium/pull/2505) | 7.4k | A script inside a popup left the whole map blank | ![merged](assets/merged.svg) |
+| [pydash](https://github.com/dgilland/pydash/pull/610) | 1.4k | Filtering by an empty list also returned records with no list at all | ![merged](assets/merged.svg) |
+| [pyexcel](https://github.com/pyexcel/pyexcel/pull/343) | 1.3k | Reading an empty file crashed | ![merged](assets/merged.svg) |
+| [smartcore](https://github.com/smartcorelib/smartcore/pull/652) | 988 | A column after two category columns overwrote part of their encoding | ![merged](assets/merged.svg) |
+| [local-deep-research](https://github.com/LearningCircuit/local-deep-research/pull/11825) | 9.9k | One search engine crashed when it was used from the Python API | ![open](assets/open.svg) |
+| [fastapi-pagination](https://github.com/uriyyo/fastapi-pagination/pull/2193) | 1.7k | Paging a query limited to 12 rows still returned every row in the table | ![open](assets/open.svg) |
+| [cyclopts](https://github.com/BrianPugh/cyclopts/pull/1276) | 1.3k | Giving one option both a value and a sub-value crashed with a raw Python error | ![open](assets/open.svg) |
+| [docformatter](https://github.com/PyCQA/docformatter/pull/492) | 601 | `:param:` lines were merged into the summary, so the parameter docs were lost | ![open](assets/open.svg) |
 
 ---
 
