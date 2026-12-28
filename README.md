@@ -79,6 +79,8 @@ A result like that only means something if the task is fair, so I keep asking th
 | [local-deep-research](https://github.com/LearningCircuit/local-deep-research/pull/11826) | Search filters were ignored when the AI model sent the list as text | ![merged](assets/merged.svg) |
 | [docformatter](https://github.com/PyCQA/docformatter/pull/492) | `:param:` lines were merged into the summary, so the parameter docs were lost | ![open](assets/open.svg) |
 | [local-deep-research](https://github.com/LearningCircuit/local-deep-research/pull/11825) | One search engine crashed when it was used from the Python API | ![open](assets/open.svg) |
+| [cyclopts](https://github.com/BrianPugh/cyclopts/pull/1276) | Giving one option both a value and a sub-value crashed with a raw Python error | ![open](assets/open.svg) |
+| [fastapi-pagination](https://github.com/uriyyo/fastapi-pagination/pull/2193) | Paging a query limited to 12 rows still returned every row in the table | ![open](assets/open.svg) |
 
 ---
 
