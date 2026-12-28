@@ -1,4 +1,4 @@
-"""Refresh the star counts in the README's contribution table and fold long lists.
+"""Refresh the languages and star counts in the README's contribution table and fold long lists.
 
 Rows between the two markers are sorted by stars. The first PAGE merged rows
 stay visible, later ones go into "see more" sections of PAGE rows, and open
@@ -14,18 +14,19 @@ from pathlib import Path
 
 README = Path(__file__).resolve().parents[2] / "README.md"
 START, END = "<!-- contributions:start -->", "<!-- contributions:end -->"
-HEADER = "| Project | Stars | What went wrong | Status |\n|---|---|---|---|\n"
-ROW = re.compile(r"(\| \[[^\]]+\]\(https://github\.com/([^/]+/[^/]+)/pull/\d+\) \| )[^|]+( \| .*)")
+HEADER = "| Project | Language | Stars | What went wrong | Status |\n|---|---|---|---|---|\n"
+ROW = re.compile(r"(\| \[[^\]]+\]\(https://github\.com/([^/]+/[^/]+)/pull/\d+\) \| )[^|]+ \| [^|]+( \| .*)")
 PAGE = 10
 
 
 @cache
-def stars(repo):
+def details(repo):
     request = urllib.request.Request(f"https://api.github.com/repos/{repo}")
     if token := os.environ.get("GITHUB_TOKEN"):
         request.add_header("Authorization", f"Bearer {token}")
     with urllib.request.urlopen(request, timeout=30) as response:
-        return json.load(response)["stargazers_count"]
+        data = json.load(response)
+    return data["language"] or "-", data["stargazers_count"]
 
 
 def short(count):
@@ -33,7 +34,11 @@ def short(count):
 
 
 def table(rows):
-    return HEADER + "\n".join(f"{row[1]}{short(stars(row[2]))}{row[3]}" for row in rows)
+    lines = []
+    for row in rows:
+        language, stars = details(row[2])
+        lines.append(f"{row[1]}{language} | {short(stars)}{row[3]}")
+    return HEADER + "\n".join(lines)
 
 
 def folded(title, rows):
@@ -45,7 +50,7 @@ def build(section):
     rows = [ROW.fullmatch(line) for line in lines]
     if not rows or None in rows:
         raise SystemExit("A row in the contribution table has an unexpected format")
-    rows.sort(key=lambda row: -stars(row[2]))
+    rows.sort(key=lambda row: -details(row[2])[1])
     merged = [row for row in rows if 'alt="merged"' in row[3]]
     waiting = [row for row in rows if 'alt="merged"' not in row[3]]
 

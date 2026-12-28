@@ -72,24 +72,24 @@ A result like that only means something if the task is fair, so I keep asking th
 
 <!-- contributions:start -->
 
-| Project | Stars | What went wrong | Status |
-|---|---|---|---|
-| [local-deep-research](https://github.com/LearningCircuit/local-deep-research/pull/11826) | 9.9k | Search filters were ignored when the AI model sent the list as text | <img src="assets/merged.svg" alt="merged" align="center" /> |
-| [local-deep-research](https://github.com/LearningCircuit/local-deep-research/pull/11822) | 9.9k | Cancelled hybrid searches had no test | <img src="assets/merged.svg" alt="merged" align="center" /> |
-| [folium](https://github.com/python-visualization/folium/pull/2505) | 7.4k | A script inside a popup left the whole map blank | <img src="assets/merged.svg" alt="merged" align="center" /> |
-| [pydash](https://github.com/dgilland/pydash/pull/610) | 1.4k | Filtering by an empty list also returned records with no list at all | <img src="assets/merged.svg" alt="merged" align="center" /> |
-| [pyexcel](https://github.com/pyexcel/pyexcel/pull/343) | 1.3k | Reading an empty file crashed | <img src="assets/merged.svg" alt="merged" align="center" /> |
-| [smartcore](https://github.com/smartcorelib/smartcore/pull/652) | 988 | A column after two category columns overwrote part of their encoding | <img src="assets/merged.svg" alt="merged" align="center" /> |
+| Project | Language | Stars | What went wrong | Status |
+|---|---|---|---|---|
+| [local-deep-research](https://github.com/LearningCircuit/local-deep-research/pull/11826) | Python | 9.9k | Search filters were ignored when the AI model sent the list as text | <img src="assets/merged.svg" alt="merged" align="texttop" /> |
+| [local-deep-research](https://github.com/LearningCircuit/local-deep-research/pull/11822) | Python | 9.9k | Cancelled hybrid searches had no test | <img src="assets/merged.svg" alt="merged" align="texttop" /> |
+| [folium](https://github.com/python-visualization/folium/pull/2505) | Python | 7.4k | A script inside a popup left the whole map blank | <img src="assets/merged.svg" alt="merged" align="texttop" /> |
+| [pydash](https://github.com/dgilland/pydash/pull/610) | Python | 1.4k | Filtering by an empty list also returned records with no list at all | <img src="assets/merged.svg" alt="merged" align="texttop" /> |
+| [pyexcel](https://github.com/pyexcel/pyexcel/pull/343) | Python | 1.3k | Reading an empty file crashed | <img src="assets/merged.svg" alt="merged" align="texttop" /> |
+| [smartcore](https://github.com/smartcorelib/smartcore/pull/652) | Rust | 988 | A column after two category columns overwrote part of their encoding | <img src="assets/merged.svg" alt="merged" align="texttop" /> |
 
 <details>
 <summary>4 in review</summary>
 
-| Project | Stars | What went wrong | Status |
-|---|---|---|---|
-| [local-deep-research](https://github.com/LearningCircuit/local-deep-research/pull/11825) | 9.9k | One search engine crashed when it was used from the Python API | <img src="assets/open.svg" alt="open" align="center" /> |
-| [fastapi-pagination](https://github.com/uriyyo/fastapi-pagination/pull/2193) | 1.7k | Paging a query limited to 12 rows still returned every row in the table | <img src="assets/open.svg" alt="open" align="center" /> |
-| [cyclopts](https://github.com/BrianPugh/cyclopts/pull/1276) | 1.3k | Giving one option both a value and a sub-value crashed with a raw Python error | <img src="assets/open.svg" alt="open" align="center" /> |
-| [docformatter](https://github.com/PyCQA/docformatter/pull/492) | 601 | `:param:` lines were merged into the summary, so the parameter docs were lost | <img src="assets/open.svg" alt="open" align="center" /> |
+| Project | Language | Stars | What went wrong | Status |
+|---|---|---|---|---|
+| [local-deep-research](https://github.com/LearningCircuit/local-deep-research/pull/11825) | Python | 9.9k | One search engine crashed when it was used from the Python API | <img src="assets/open.svg" alt="open" align="texttop" /> |
+| [fastapi-pagination](https://github.com/uriyyo/fastapi-pagination/pull/2193) | Python | 1.7k | Paging a query limited to 12 rows still returned every row in the table | <img src="assets/open.svg" alt="open" align="texttop" /> |
+| [cyclopts](https://github.com/BrianPugh/cyclopts/pull/1276) | Python | 1.3k | Giving one option both a value and a sub-value crashed with a raw Python error | <img src="assets/open.svg" alt="open" align="texttop" /> |
+| [docformatter](https://github.com/PyCQA/docformatter/pull/492) | Python | 601 | `:param:` lines were merged into the summary, so the parameter docs were lost | <img src="assets/open.svg" alt="open" align="texttop" /> |
 
 </details>
 
