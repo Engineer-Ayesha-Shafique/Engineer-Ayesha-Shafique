@@ -77,7 +77,7 @@ A result like that only means something if the task is fair, so I keep asking th
 | [local-deep-research](https://github.com/LearningCircuit/local-deep-research/pull/11826) | Python | 9.9k | Search filters were ignored when the AI model sent the list as text | <img src="assets/merged.svg" alt="merged" align="texttop" /> |
 | [local-deep-research](https://github.com/LearningCircuit/local-deep-research/pull/11822) | Python | 9.9k | Cancelled hybrid searches had no test | <img src="assets/merged.svg" alt="merged" align="texttop" /> |
 | [folium](https://github.com/python-visualization/folium/pull/2505) | Python | 7.4k | A script inside a popup left the whole map blank | <img src="assets/merged.svg" alt="merged" align="texttop" /> |
-| [pydash](https://github.com/dgilland/pydash/pull/610) | Python | 1.4k | Filtering by an empty list also returned records with no list at all | <img src="assets/merged.svg" alt="merged" align="texttop" /> |
+| [pydash](https://github.com/dgilland/pydash/pull/610) | Python | 1.5k | Filtering by an empty list also returned records with no list at all | <img src="assets/merged.svg" alt="merged" align="texttop" /> |
 | [cyclopts](https://github.com/BrianPugh/cyclopts/pull/1276) | Python | 1.3k | Giving one option both a value and a sub-value crashed with a raw Python error | <img src="assets/merged.svg" alt="merged" align="texttop" /> |
 | [pyexcel](https://github.com/pyexcel/pyexcel/pull/343) | Python | 1.3k | Reading an empty file crashed | <img src="assets/merged.svg" alt="merged" align="texttop" /> |
 | [smartcore](https://github.com/smartcorelib/smartcore/pull/652) | Rust | 989 | A column after two category columns overwrote part of their encoding | <img src="assets/merged.svg" alt="merged" align="texttop" /> |
