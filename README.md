@@ -85,11 +85,13 @@ A result like that only means something if the task is fair, so I keep asking th
 | [docformatter](https://github.com/PyCQA/docformatter/pull/492) | Python | 601 | `:param:` lines were merged into the summary, so the parameter docs were lost | <img src="assets/merged.svg" alt="merged" align="texttop" /> |
 
 <details>
-<summary>2 in review</summary>
+<summary>4 in review</summary>
 
 | Project | Language | Stars | What went wrong | Status |
 |---|---|---|---|---|
+| [rhai](https://github.com/rhaiscript/rhai/pull/1331) | Rust | 5.9k | Scripts could not set an optional text field on a Rust type | <img src="assets/open.svg" alt="open" align="texttop" /> |
 | [fastapi-pagination](https://github.com/uriyyo/fastapi-pagination/pull/2193) | Python | 1.7k | Paging a query limited to 12 rows still returned every row in the table | <img src="assets/open.svg" alt="open" align="texttop" /> |
+| [jsoncons](https://github.com/danielaparker/jsoncons/pull/884) | C++ | 871 | A CSV with backslash escapes lost values ending in a backslash | <img src="assets/open.svg" alt="open" align="texttop" /> |
 | [json-2-csv](https://github.com/mrodrig/json-2-csv/pull/349) | TypeScript | 458 | A CSV with a separator such as `::` was read as a single column | <img src="assets/open.svg" alt="open" align="texttop" /> |
 
 </details>
