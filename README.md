@@ -78,20 +78,28 @@ A result like that only means something if the task is fair, so I keep asking th
 | [local-deep-research](https://github.com/LearningCircuit/local-deep-research/pull/11822) | Python | 9.9k | Cancelled hybrid searches had no test | <img src="assets/merged.svg" alt="merged" align="texttop" /> |
 | [local-deep-research](https://github.com/LearningCircuit/local-deep-research/pull/11825) | Python | 9.9k | One search engine crashed when it was used from the Python API | <img src="assets/merged.svg" alt="merged" align="texttop" /> |
 | [folium](https://github.com/python-visualization/folium/pull/2505) | Python | 7.4k | A script inside a popup left the whole map blank | <img src="assets/merged.svg" alt="merged" align="texttop" /> |
+| [rhai](https://github.com/rhaiscript/rhai/pull/1331) | Rust | 5.9k | Scripts could not set an optional text field on a Rust type | <img src="assets/merged.svg" alt="merged" align="texttop" /> |
 | [pydash](https://github.com/dgilland/pydash/pull/610) | Python | 1.5k | Filtering by an empty list also returned records with no list at all | <img src="assets/merged.svg" alt="merged" align="texttop" /> |
 | [cyclopts](https://github.com/BrianPugh/cyclopts/pull/1276) | Python | 1.3k | Giving one option both a value and a sub-value crashed with a raw Python error | <img src="assets/merged.svg" alt="merged" align="texttop" /> |
 | [pyexcel](https://github.com/pyexcel/pyexcel/pull/343) | Python | 1.3k | Reading an empty file crashed | <img src="assets/merged.svg" alt="merged" align="texttop" /> |
 | [smartcore](https://github.com/smartcorelib/smartcore/pull/652) | Rust | 989 | A column after two category columns overwrote part of their encoding | <img src="assets/merged.svg" alt="merged" align="texttop" /> |
-| [docformatter](https://github.com/PyCQA/docformatter/pull/492) | Python | 601 | `:param:` lines were merged into the summary, so the parameter docs were lost | <img src="assets/merged.svg" alt="merged" align="texttop" /> |
+| [jsoncons](https://github.com/danielaparker/jsoncons/pull/884) | C++ | 871 | A CSV with backslash escapes lost values ending in a backslash | <img src="assets/merged.svg" alt="merged" align="texttop" /> |
 
 <details>
-<summary>4 in review</summary>
+<summary>see more: 11 to 11 of 11</summary>
 
 | Project | Language | Stars | What went wrong | Status |
 |---|---|---|---|---|
-| [rhai](https://github.com/rhaiscript/rhai/pull/1331) | Rust | 5.9k | Scripts could not set an optional text field on a Rust type | <img src="assets/open.svg" alt="open" align="texttop" /> |
+| [docformatter](https://github.com/PyCQA/docformatter/pull/492) | Python | 601 | `:param:` lines were merged into the summary, so the parameter docs were lost | <img src="assets/merged.svg" alt="merged" align="texttop" /> |
+
+</details>
+
+<details>
+<summary>2 in review</summary>
+
+| Project | Language | Stars | What went wrong | Status |
+|---|---|---|---|---|
 | [fastapi-pagination](https://github.com/uriyyo/fastapi-pagination/pull/2193) | Python | 1.7k | Paging a query limited to 12 rows still returned every row in the table | <img src="assets/open.svg" alt="open" align="texttop" /> |
-| [jsoncons](https://github.com/danielaparker/jsoncons/pull/884) | C++ | 871 | A CSV with backslash escapes lost values ending in a backslash | <img src="assets/open.svg" alt="open" align="texttop" /> |
 | [json-2-csv](https://github.com/mrodrig/json-2-csv/pull/349) | TypeScript | 458 | A CSV with a separator such as `::` was read as a single column | <img src="assets/open.svg" alt="open" align="texttop" /> |
 
 </details>
