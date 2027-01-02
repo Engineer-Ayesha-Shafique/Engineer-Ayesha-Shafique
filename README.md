@@ -95,10 +95,12 @@ A result like that only means something if the task is fair, so I keep asking th
 </details>
 
 <details>
-<summary>2 in review</summary>
+<summary>4 in review</summary>
 
 | Project | Language | Stars | What went wrong | Status |
 |---|---|---|---|---|
+| [lancet](https://github.com/duke-git/lancet/pull/567) | Go | 5.3k | Leaving a loop over an ordered map early locked the map forever | <img src="assets/open.svg" alt="open" align="texttop" /> |
+| [diff2html](https://github.com/rtfpessoa/diff2html/pull/669) | TypeScript | 3.4k | Absolute paths lost their leading slash in the file name | <img src="assets/open.svg" alt="open" align="texttop" /> |
 | [fastapi-pagination](https://github.com/uriyyo/fastapi-pagination/pull/2193) | Python | 1.7k | Paging a query limited to 12 rows still returned every row in the table | <img src="assets/open.svg" alt="open" align="texttop" /> |
 | [json-2-csv](https://github.com/mrodrig/json-2-csv/pull/349) | TypeScript | 458 | A CSV with a separator such as `::` was read as a single column | <img src="assets/open.svg" alt="open" align="texttop" /> |
 
